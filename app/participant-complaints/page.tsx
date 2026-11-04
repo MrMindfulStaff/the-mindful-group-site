@@ -122,7 +122,7 @@ export default function ComplaintPage() {
 
               <div>
                 <a
-                  href="https://www.employmilwaukee.org/Employ-Milwaukee/Policies/Grievance-Procedure.htm"
+                  href="https://www.employmilwaukee.org/Employ-MKE/Agency-Policies1/Grievance-Procedure-01.01.26.pdf"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-2 text-primary text-sm font-semibold uppercase tracking-wider hover:text-primary-light transition-colors"
