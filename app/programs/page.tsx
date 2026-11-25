@@ -2,6 +2,7 @@ import Link from "next/link";
 import Image from "next/image";
 import type { Metadata } from "next";
 import { BOOKING } from "@/lib/booking";
+import { ORIENTATION_BOOKING_PAUSED as PAUSED } from "@/lib/orientation-dates";
 
 export const metadata: Metadata = {
   title: "Programs | The Mindful Group",
@@ -17,7 +18,7 @@ const programs = [
       "State-certified nursing assistant and community-based residential facility training. Launch a healthcare career with direct job placement through Mindful Staffing.",
     details: [
       "State-certified CNA and CBRF curriculum",
-      "Orientation sessions on Tuesdays",
+      ...(PAUSED ? [] : ["Orientation sessions on Tuesdays"]),
       "Direct employment pipeline",
       "Full wraparound support included",
     ],
@@ -34,7 +35,7 @@ const programs = [
       "5 weeks hands-on remodeling",
       "Real job site experience",
       "Connects to homeownership pathway",
-      "Tuesday orientation sessions",
+      ...(PAUSED ? [] : ["Tuesday orientation sessions"]),
     ],
     href: "/programs/construction",
     bookingUrl: BOOKING.construction,
@@ -140,7 +141,9 @@ export default function ProgramsPage() {
                         href={p.bookingUrl}
                         className="px-8 py-4 bg-accent text-white font-semibold text-sm uppercase tracking-wider rounded-md hover:bg-accent-light transition-colors text-center"
                       >
-                        Book Orientation
+                        {PAUSED && p.bookingUrl.startsWith(BOOKING.general)
+                          ? "Training Updates"
+                          : "Book Orientation"}
                       </Link>
                       <Link
                         href={p.href}
@@ -181,14 +184,15 @@ export default function ProgramsPage() {
             Ready to <span className="text-primary">Get Started?</span>
           </h2>
           <p className="text-text-light text-lg mb-10 max-w-2xl mx-auto">
-            Attend an orientation session — no commitment required. Learn about
-            our programs, meet the team, and see if it&apos;s the right fit.
+            {PAUSED
+              ? "Training orientations are paused until further notice. Current information about training and orientations is on our booking page."
+              : "Attend an orientation session — no commitment required. Learn about our programs, meet the team, and see if it's the right fit."}
           </p>
           <Link
             href={BOOKING.general}
             className="inline-block px-8 py-4 bg-accent text-white font-semibold text-sm uppercase tracking-wider rounded-md hover:bg-accent-light transition-colors"
           >
-            Book an Orientation
+            {PAUSED ? "Training Updates" : "Book an Orientation"}
           </Link>
         </div>
       </section>

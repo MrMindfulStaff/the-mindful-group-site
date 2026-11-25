@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { BOOKING } from "@/lib/booking";
+import { ORIENTATION_BOOKING_PAUSED as PAUSED } from "@/lib/orientation-dates";
 import ContactForm from "./ContactForm";
 
 export const metadata: Metadata = {
@@ -51,15 +52,17 @@ export default function ContactPage() {
                   <a href="mailto:Info@TheMindfulGroupInc.Org" className="text-text-light text-sm hover:text-primary transition-colors">Info@TheMindfulGroupInc.Org</a>
                 </div>
                 <div className="bg-white border border-border-light rounded-lg p-6">
-                  <h3 className="text-text text-sm uppercase tracking-wider mb-3">Ready to Enroll?</h3>
+                  <h3 className="text-text text-sm uppercase tracking-wider mb-3">{PAUSED ? "Looking for Training Information?" : "Ready to Enroll?"}</h3>
                   <p className="text-text-light text-sm leading-relaxed mb-4">
-                    Skip the form — book an orientation directly to learn about our programs.
+                    {PAUSED
+                      ? "Training orientations are paused until further notice. Current information is on our booking page."
+                      : "Skip the form — book an orientation directly to learn about our programs."}
                   </p>
                   <Link
                     href={BOOKING.general}
                     className="inline-block px-6 py-3 bg-accent text-white font-semibold text-xs uppercase tracking-wider rounded-md hover:bg-accent-light transition-colors"
                   >
-                    Book Orientation
+                    {PAUSED ? "Training Updates" : "Book Orientation"}
                   </Link>
                 </div>
 

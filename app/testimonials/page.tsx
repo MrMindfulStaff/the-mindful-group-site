@@ -1,6 +1,7 @@
 import Link from "next/link";
 import type { Metadata } from "next";
 import { BOOKING } from "@/lib/booking";
+import { ORIENTATION_BOOKING_PAUSED as PAUSED } from "@/lib/orientation-dates";
 
 export const metadata: Metadata = {
   title: "Student Stories | The Mindful Group",
@@ -192,7 +193,7 @@ export default function TestimonialsPage() {
               href={BOOKING.general}
               className="px-8 py-4 bg-accent text-white font-semibold text-sm uppercase tracking-wider hover:bg-accent-light transition-colors rounded-md"
             >
-              Book an Orientation
+              {PAUSED ? "Training Updates" : "Book an Orientation"}
             </Link>
             <Link
               href="/programs"

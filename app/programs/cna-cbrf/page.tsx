@@ -2,6 +2,7 @@ import Link from "next/link";
 import Image from "next/image";
 import type { Metadata } from "next";
 import { BOOKING } from "@/lib/booking";
+import { ORIENTATION_BOOKING_PAUSED as PAUSED } from "@/lib/orientation-dates";
 
 export const metadata: Metadata = {
   title: "CNA/CBRF Training | The Mindful Group",
@@ -19,7 +20,7 @@ export default function CNACBRFPage() {
           </Link>
           <div className="flex items-center gap-3 mb-6">
             <span className="text-[10px] uppercase tracking-[0.2em] border border-border-light text-primary/60 px-2 py-0.5 rounded-md">Healthcare</span>
-            <span className="text-[10px] uppercase tracking-[0.2em] border border-primary/20 text-primary/60 px-2 py-0.5 rounded-md">Enrolling</span>
+            <span className="text-[10px] uppercase tracking-[0.2em] border border-primary/20 text-primary/60 px-2 py-0.5 rounded-md">{PAUSED ? "Paused" : "Enrolling"}</span>
           </div>
           <h1 className="text-4xl md:text-6xl font-heading text-text leading-tight mb-8">
             CNA/CBRF <span className="text-primary">Training</span>
@@ -31,7 +32,7 @@ export default function CNACBRFPage() {
             href={BOOKING.cnaCbrf}
             className="inline-block px-8 py-4 bg-accent text-white font-semibold text-sm uppercase tracking-wider rounded-md hover:bg-accent-light transition-colors"
           >
-            Book Orientation
+            {PAUSED ? "Training Updates" : "Book Orientation"}
           </Link>
         </div>
       </section>
@@ -59,7 +60,7 @@ export default function CNACBRFPage() {
               <h3 className="text-text font-semibold text-sm uppercase tracking-wider mb-6">Program Details</h3>
               <div className="space-y-4">
                 {[
-                  { label: "Orientation", value: "1.5 hours, Tuesdays" },
+                  { label: "Orientation", value: PAUSED ? "Paused until further notice" : "1.5 hours, Tuesdays" },
                   { label: "Location", value: "4201 N 27th St, Milwaukee" },
                   { label: "Certification", value: "State CNA & CBRF" },
                   { label: "Employment", value: "Direct placement pipeline" },
@@ -89,14 +90,16 @@ export default function CNACBRFPage() {
             Take the <span className="text-primary">First Step</span>
           </h2>
           <p className="text-text-light text-lg mb-10">
-            Book an orientation to learn more about the program, meet our team, and start your journey into healthcare.
+            {PAUSED
+              ? "Training orientations are paused until further notice. Current information about CNA/CBRF training is on our booking page."
+              : "Book an orientation to learn more about the program, meet our team, and start your journey into healthcare."}
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link
               href={BOOKING.cnaCbrf}
               className="px-8 py-4 bg-accent text-white font-semibold text-sm uppercase tracking-wider rounded-md hover:bg-accent-light transition-colors"
             >
-              Book Orientation
+              {PAUSED ? "Training Updates" : "Book Orientation"}
             </Link>
             <Link href="/contact" className="px-8 py-4 border border-primary text-primary text-sm uppercase tracking-wider rounded-md hover:bg-primary/10 transition-colors">
               Ask a Question

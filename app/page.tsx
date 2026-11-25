@@ -3,6 +3,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import { BOOKING } from "@/lib/booking";
+import { ORIENTATION_BOOKING_PAUSED as PAUSED } from "@/lib/orientation-dates";
 import { motion } from "framer-motion";
 import AnimatedSection, {
   StaggerContainer,
@@ -106,7 +107,7 @@ function FallbackHome() {
                 className="px-[2.5vw] py-[0.8vw] bg-[#C9A030] hover:bg-[#b8911f] text-black font-bold uppercase tracking-wider rounded transition-colors whitespace-nowrap shadow-lg text-[1.2vw] min-text-[11px]"
                 style={{ fontSize: "clamp(11px, 1.2vw, 15px)" }}
               >
-                Start Your Journey →
+                {PAUSED ? "Training Updates →" : "Start Your Journey →"}
               </Link>
               <Link
                 href="/programs"
@@ -205,7 +206,7 @@ function FallbackHome() {
                 href={BOOKING.general}
                 className="px-8 py-4 bg-accent text-white font-semibold text-sm uppercase tracking-wider hover:bg-accent-light transition-colors text-center rounded-md"
               >
-                Enroll in a Program
+                {PAUSED ? "Training Updates" : "Enroll in a Program"}
               </Link>
               <Link
                 href="/get-involved"
@@ -415,15 +416,15 @@ function FallbackHome() {
                   Ready to Start Your Career?
                 </h3>
                 <p className="text-text-light text-sm leading-relaxed mb-8">
-                  Attend an orientation session to learn about our programs, meet
-                  our team, and begin your journey. No prerequisites.
-                  Just show up ready to change your life.
+                  {PAUSED
+                    ? "Training orientations are paused until further notice. Current information about training and orientations is on our booking page."
+                    : "Attend an orientation session to learn about our programs, meet our team, and begin your journey. No prerequisites. Just show up ready to change your life."}
                 </p>
                 <Link
                   href={BOOKING.general}
                   className="inline-block px-8 py-4 bg-accent text-white font-semibold text-sm uppercase tracking-wider hover:bg-accent-light transition-colors rounded-md"
                 >
-                  Book an Orientation
+                  {PAUSED ? "Training Updates" : "Book an Orientation"}
                 </Link>
               </div>
             </AnimatedSection>

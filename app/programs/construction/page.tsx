@@ -2,6 +2,7 @@ import Link from "next/link";
 import Image from "next/image";
 import type { Metadata } from "next";
 import { BOOKING } from "@/lib/booking";
+import { ORIENTATION_BOOKING_PAUSED as PAUSED } from "@/lib/orientation-dates";
 
 export const metadata: Metadata = {
   title: "Construction Training | The Mindful Group",
@@ -16,7 +17,7 @@ export default function ConstructionPage() {
           <Link href="/programs" className="text-primary text-sm uppercase tracking-wider hover:text-primary-light transition-colors mb-6 inline-block">&larr; All Programs</Link>
           <div className="flex items-center gap-3 mb-6">
             <span className="text-[10px] uppercase tracking-[0.2em] border border-border-light text-primary/60 px-2 py-0.5 rounded-md">Trades</span>
-            <span className="text-[10px] uppercase tracking-[0.2em] border border-primary/20 text-primary/60 px-2 py-0.5 rounded-md">Enrolling</span>
+            <span className="text-[10px] uppercase tracking-[0.2em] border border-primary/20 text-primary/60 px-2 py-0.5 rounded-md">{PAUSED ? "Paused" : "Enrolling"}</span>
           </div>
           <h1 className="text-4xl md:text-6xl font-heading text-text leading-tight mb-8">
             Construction <span className="text-primary">Training</span>
@@ -24,7 +25,7 @@ export default function ConstructionPage() {
           <p className="text-text-light text-lg max-w-3xl mb-10">
             The Mindful Way Building Trades Training. A 9-week program featuring 5 weeks of hands-on remodeling training on real Milwaukee job sites.
           </p>
-          <Link href={BOOKING.construction} className="inline-block px-8 py-4 bg-accent text-white font-semibold text-sm uppercase tracking-wider rounded-md hover:bg-accent-light transition-colors">Book Orientation</Link>
+          <Link href={BOOKING.construction} className="inline-block px-8 py-4 bg-accent text-white font-semibold text-sm uppercase tracking-wider rounded-md hover:bg-accent-light transition-colors">{PAUSED ? "Training Updates" : "Book Orientation"}</Link>
         </div>
       </section>
 
@@ -53,7 +54,7 @@ export default function ConstructionPage() {
                 {[
                   { label: "Duration", value: "9 Weeks" },
                   { label: "Hands-On", value: "5 weeks remodeling" },
-                  { label: "Orientation", value: "1.5 hours, Tuesdays" },
+                  { label: "Orientation", value: PAUSED ? "Paused until further notice" : "1.5 hours, Tuesdays" },
                   { label: "Location", value: "4201 N 27th St, Milwaukee" },
                   { label: "Support", value: "Child care, transport, housing" },
                 ].map((d) => (
@@ -75,9 +76,9 @@ export default function ConstructionPage() {
       <section className="py-24">
         <div className="max-w-4xl mx-auto px-6 text-center">
           <h2 className="text-3xl md:text-4xl font-heading text-text mb-6">Ready to <span className="text-primary">Build?</span></h2>
-          <p className="text-text-light text-lg mb-10">Book an orientation to learn about the program and start your career in the trades.</p>
+          <p className="text-text-light text-lg mb-10">{PAUSED ? "Training orientations are paused until further notice. Current information about construction training is on our booking page." : "Book an orientation to learn about the program and start your career in the trades."}</p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Link href={BOOKING.construction} className="px-8 py-4 bg-accent text-white font-semibold text-sm uppercase tracking-wider rounded-md hover:bg-accent-light transition-colors">Book Orientation</Link>
+            <Link href={BOOKING.construction} className="px-8 py-4 bg-accent text-white font-semibold text-sm uppercase tracking-wider rounded-md hover:bg-accent-light transition-colors">{PAUSED ? "Training Updates" : "Book Orientation"}</Link>
             <Link href="/contact" className="px-8 py-4 border border-primary text-primary text-sm uppercase tracking-wider rounded-md hover:bg-primary/10 transition-colors">Ask a Question</Link>
           </div>
         </div>

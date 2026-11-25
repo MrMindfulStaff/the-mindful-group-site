@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, useRef, useEffect } from "react";
+import { ORIENTATION_BOOKING_PAUSED as PAUSED } from "@/lib/orientation-dates";
 import { motion, AnimatePresence } from "framer-motion";
 
 interface Message {
@@ -30,7 +31,7 @@ function renderMessageContent(text: string, isUser: boolean) {
     // Bare URL
     if (part.match(/^https?:\/\//)) {
       const label = part.includes("book-online")
-        ? "Book an Orientation"
+        ? PAUSED ? "Training Updates" : "Book an Orientation"
         : part.includes("service-page")
           ? "Book Here"
           : part.includes("participant-complaints")

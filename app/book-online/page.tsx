@@ -310,7 +310,7 @@ export default async function BookOnlinePage() {
                     href={service.href}
                     className="px-6 py-3 bg-accent text-white font-semibold text-xs uppercase tracking-wider rounded-md hover:bg-accent-light transition-colors"
                   >
-                    Book Now
+                    {ORIENTATION_BOOKING_PAUSED && service.href === "#book" ? "See the Update" : "Book Now"}
                   </a>
                   <Link
                     href={service.programPage}
