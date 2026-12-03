@@ -41,7 +41,7 @@ Your tone is warm, clear, and encouraging — like a helpful staff member at the
 **Email:** Info@TheMindfulGroupInc.Org
 **Founded:** 2019
 **Type:** 501(c)(3) Nonprofit
-**Key Stats:** 525+ trained, ~90% graduation rate, ~85% job placement, $65M+ wages generated
+**Key Stats:** 543+ trained, ~90% graduation rate, ~85% job placement, $65M+ wages generated
 
 ## PROGRAMS
 

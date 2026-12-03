@@ -60,7 +60,7 @@ export default function StellarEnginePage() {
         <div className="max-w-7xl mx-auto px-6">
           <div className="grid grid-cols-2 md:grid-cols-5 gap-4">
             {[
-              { stat: "525+", label: "Individuals Trained" },
+              { stat: "543+", label: "Individuals Trained" },
               { stat: "~90%", label: "Graduation Rate" },
               { stat: "~85%", label: "Job Placement Rate" },
               { stat: null, label: "Cumulative Wages", isTicker: true },

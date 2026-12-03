@@ -76,7 +76,7 @@ const testimonials = [
 ];
 
 const impactStats = [
-  { stat: "525+", label: "People Trained" },
+  { stat: "543+", label: "People Trained" },
   { stat: "~90%", label: "Graduation Rate" },
   { stat: "~85%", label: "Job Placement" },
   { stat: "$65M+", label: "Wages Generated" },
@@ -184,7 +184,7 @@ export default function TestimonialsPage() {
             Ready to Write Your Own Story?
           </h2>
           <p className="text-white/80 text-lg mb-10">
-            Join the 525+ people who have transformed their lives through The
+            Join the 543+ people who have transformed their lives through The
             Mindful Group. Full support. Real careers.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">

@@ -13,7 +13,7 @@ import WagesTicker from "@/components/WagesTicker";
 import PhotoCarousel from "@/components/PhotoCarousel";
 
 const metrics = [
-  { value: 525, suffix: "+", label: "People Trained" },
+  { value: 543, suffix: "+", label: "People Trained" },
   { value: 90, suffix: "%", label: "Graduation Rate" },
   { value: 85, suffix: "%", label: "Job Placement" },
   { value: 65, prefix: "$", suffix: "M+", label: "Wages Generated" },
@@ -437,7 +437,7 @@ function FallbackHome() {
                   Invest in What Works
                 </h3>
                 <p className="text-text-light text-sm leading-relaxed mb-8">
-                  525+ trained, 90% graduation rate, 85% job placement.
+                  543+ trained, 90% graduation rate, 85% job placement.
                   Your investment creates direct, measurable impact in
                   Milwaukee&apos;s most underserved communities.
                 </p>

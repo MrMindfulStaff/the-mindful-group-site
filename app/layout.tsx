@@ -16,7 +16,7 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://themindfulgroupinc.org"),
   title: "The Mindful Group | Community First. Opportunity Always.",
   description:
-    "Milwaukee's workforce training nonprofit. CNA/CBRF, Construction, and Career Development programs with wraparound support. 525+ trained. 90% graduation rate. 85% job placement.",
+    "Milwaukee's workforce training nonprofit. CNA/CBRF, Construction, and Career Development programs with wraparound support. 543+ trained. 90% graduation rate. 85% job placement.",
   keywords: [
     "The Mindful Group",
     "workforce development",
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "The Mindful Group | Community First. Opportunity Always.",
     description:
-      "Milwaukee's workforce training nonprofit. 525+ trained. 90% graduation rate. 85% job placement.",
+      "Milwaukee's workforce training nonprofit. 543+ trained. 90% graduation rate. 85% job placement.",
     type: "website",
     siteName: "The Mindful Group",
   },
@@ -39,7 +39,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "The Mindful Group | Community First. Opportunity Always.",
     description:
-      "Milwaukee's workforce training nonprofit. 525+ trained. 90% graduation rate. 85% job placement.",
+      "Milwaukee's workforce training nonprofit. 543+ trained. 90% graduation rate. 85% job placement.",
   },
 };
 

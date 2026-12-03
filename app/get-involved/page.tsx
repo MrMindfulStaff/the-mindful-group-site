@@ -109,7 +109,7 @@ export default function GetInvolvedPage() {
           </h2>
           <div className="grid md:grid-cols-4 gap-8 mb-12">
             {[
-              { stat: "525+", label: "People Trained" },
+              { stat: "543+", label: "People Trained" },
               { stat: "90%", label: "Graduation Rate" },
               { stat: "85%", label: "Job Placement" },
               { stat: "$65M+", label: "Wages Generated" },

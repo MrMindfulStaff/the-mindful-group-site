@@ -11,4 +11,4 @@ The traditional nonprofit model has a fatal flaw: it depends entirely on externa
 
 The Stellar Engine represents a fundamentally different approach. Instead of asking "how do we get more grants?", it asks "how do we generate our own revenue?" The answer: by placing trained graduates in jobs through a staffing arm, creating a revenue stream that is directly tied to participant outcomes.
 
-This is not a theoretical model. The Mindful Group has operated this way for 9 years in Milwaukee's 53206, training over 525 individuals with a 90% graduation rate and 85% job placement rate. The model works. The question is no longer whether it works — it's how fast it can replicate.
+This is not a theoretical model. The Mindful Group has operated this way for 9 years in Milwaukee's 53206, training over 543 individuals with a 90% graduation rate and 85% job placement rate. The model works. The question is no longer whether it works — it's how fast it can replicate.
